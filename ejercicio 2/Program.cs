@@ -1,4 +1,4 @@
-﻿void MostrarNombre()
+﻿static void MostrarNombre()
 {
     Console.WriteLine("Eduardo");
 }

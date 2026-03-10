@@ -1,6 +1,20 @@
 <Solution>
   <Project Path="ejercicio 1/ejercicio 1.csproj" />
+  <Project Path="ejercicio 10/ejercicio 10.csproj" Id="73279854-7067-46ef-9249-338c060c2fca" />
+  <Project Path="ejercicio 11/ejercicio 11.csproj" Id="5ec62d98-d86d-480c-8963-eea0f7026a09" />
+  <Project Path="ejercicio 13/ejercicio 13.csproj" Id="73b1b498-e02d-4520-abd2-070f97cbc259" />
+  <Project Path="ejercicio 14/ejercicio 14.csproj" Id="0dee234f-4dec-4ea4-a0d2-79db2dde5271" />
+  <Project Path="ejercicio 15/ejercicio 15.csproj" Id="7fc4b554-9d8e-401d-8cce-d715fedc0358" />
+  <Project Path="ejercicio 16/ejercicio 16.csproj" Id="6c7b3da2-4e25-4560-9725-4a43417f6b46" />
+  <Project Path="ejercicio 17/ejercicio 17.csproj" Id="005ea075-549c-4642-a54a-4bccf8560d44" />
+  <Project Path="ejercicio 18/ejercicio 18.csproj" Id="f85fbd2a-65f6-4c5c-af4e-7be1617c0dcc" />
   <Project Path="ejercicio 2/ejercicio 2.csproj" />
   <Project Path="ejercicio 3/ejercicio 3.csproj" />
   <Project Path="ejercicio 4/ejercicio 4.csproj" />
+  <Project Path="ejercicio 5/ejercicio 5.csproj" Id="72d4c08a-7b3e-41d0-aec6-0e19453ca488" />
+  <Project Path="ejercicio 6/ejercicio 6.csproj" Id="5a8caf02-4d01-409e-9238-a93ba6e016a9" />
+  <Project Path="ejercicio 7/ejercicio 7.csproj" Id="4689e0e0-267c-46d6-8701-e4145acd6cac" />
+  <Project Path="ejercicio 8/ejercicio 8.csproj" Id="58eeae31-9e15-48f1-8eb3-f977c03dc068" />
+  <Project Path="ejercicio 9/ejercicio 9.csproj" Id="4faf020b-6496-46db-b57a-06c3bf049a15" />
+  <Project Path="ejericio 12/ejericio 12.csproj" Id="aba9ff60-d92f-4025-ab1e-b06bf3fa9443" />
 </Solution>

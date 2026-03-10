@@ -1,4 +1,4 @@
-﻿ void Saludar()
+﻿static void Saludar()
 {
     Console.WriteLine("Hola, bienvenido.");
 }
