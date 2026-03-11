@@ -14,7 +14,7 @@
 Console.WriteLine("numero 1: ");
 int a = int.Parse(Console.ReadLine());
 
-Console.WriteLine("numnero 2: ");
+Console.WriteLine("numero 2: ");
 int  b = int.Parse(Console.ReadLine());
 
 Console.WriteLine("numero 3: ");
